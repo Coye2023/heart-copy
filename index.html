@@ -405,6 +405,49 @@
         max-width: none;
       }
     }
+    /* 상단 시리즈 상호 연결 메뉴 */
+    .series-nav {
+      display: flex;
+      flex-wrap: nowrap;
+      align-items: center;
+      gap: 8px;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      margin-bottom: 16px;
+      padding-bottom: 2px;
+    }
+    .series-nav::-webkit-scrollbar {
+      display: none;
+    }
+    .series-chip {
+      flex: 0 0 auto;
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 8px 15px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 700;
+      transition: all 0.15s ease;
+    }
+    .series-chip:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    .series-chip.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    .cta-sub-title.series-more {
+      margin-top: 20px;
+    }
   </style>
 <script data-goatcounter="https://aiwositai.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
@@ -425,6 +468,13 @@
         <button class="btn" id="themeToggle">🌙 다크모드</button>
       </div>
     </header>
+
+    <nav class="series-nav" aria-label="특수기호 시리즈 메뉴">
+      <a class="series-chip active" href="https://coye2023.github.io/heart-copy/" aria-current="page">♥ 하트</a>
+      <a class="series-chip" href="https://coye2023.github.io/star-copy/">★ 별</a>
+      <a class="series-chip" href="https://coye2023.github.io/arrow-copy/">→ 화살표</a>
+      <a class="series-chip" href="https://coye2023.github.io/check-copy/">✓ 체크</a>
+    </nav>
 
     <div class="controls">
       <input type="text" class="search-box" id="searchInput" placeholder="예: 검은 하트, 리본, 카오모지, 응원, 우정...">
@@ -457,6 +507,12 @@
       <div class="cta-links">
         <a class="cta-sub-btn" href="https://blog.naver.com/aiwositai/224358955403" target="_blank" rel="noopener">아이폰 텍스트 대치 꿀팁</a>
         <a class="cta-sub-btn" href="https://blog.naver.com/aiwositai/223861394165" target="_blank" rel="noopener">특수문자 전체 모음 꿀팁</a>
+      </div>
+      <div class="cta-sub-title series-more">다른 특수기호 모음</div>
+      <div class="cta-links">
+        <a class="cta-sub-btn" href="https://coye2023.github.io/star-copy/">★ 별 특수기호 모음</a>
+        <a class="cta-sub-btn" href="https://coye2023.github.io/arrow-copy/">→ 화살표 특수기호 모음</a>
+        <a class="cta-sub-btn" href="https://coye2023.github.io/check-copy/">✓ 체크 특수기호 모음</a>
       </div>
     </section>
 
